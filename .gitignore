@@ -1,0 +1,74 @@
+# =========================
+# Visual Studio
+# =========================
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.slnx.user
+
+# =========================
+# Build results
+# =========================
+[Bb]in/
+[Oo]bj/
+Debug/
+Release/
+
+# =========================
+# .NET / NuGet
+# =========================
+*.deps.json
+*.runtimeconfig.json
+project.assets.json
+project.nuget.cache
+*.nupkg
+packages/
+.nuget/
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+
+# =========================
+# Test results / coverage
+# =========================
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+coverage/
+
+# =========================
+# IDEs (Rider / VS Code)
+# =========================
+.idea/
+.vscode/
+
+# =========================
+# Resharper
+# =========================
+_ReSharper*/
+*.DotSettings.user
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Selenium / WebDrivers
+# =========================
+chromedriver.exe
+geckodriver.exe
+**/selenium-manager*
+
+# =========================
+# Temporary files
+# =========================
+*.tmp
+*.temp
