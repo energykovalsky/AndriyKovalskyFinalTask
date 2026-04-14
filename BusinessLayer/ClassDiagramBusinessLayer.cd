@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="BusinessLayer.PageObjects.AccountPage">
+    <Position X="8.25" Y="3.75" Width="2" />
+    <TypeIdentifier>
+      <HashCode>BABAAAAAMAAAAAIAAAAAAAAAAAAAAAAACAAAAAAAQAA=</HashCode>
+      <FileName>PageObjects\AccountPage.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BusinessLayer.PageObjects.AccountSuccessPage">
+    <Position X="6" Y="3.75" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAAIAAAMgAAAAAAAAAACAAAAAAAAAAACAAAAAAAAQA=</HashCode>
+      <FileName>PageObjects\AccountSuccessPage.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BusinessLayer.PageObjects.BasePage">
+    <Position X="6.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>CAAAAAAAAAAAABAIACAAAAABAgAAAAAAEAAAAAAAAgA=</HashCode>
+      <FileName>PageObjects\BasePage.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BusinessLayer.PageObjects.HomePage">
+    <Position X="0.5" Y="3.75" Width="2.75" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAEAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAQA=</HashCode>
+      <FileName>PageObjects\HomePage.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BusinessLayer.PageObjects.LoginPage">
+    <Position X="0.5" Y="5.75" Width="2.75" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAgAAAAAAAA=</HashCode>
+      <FileName>PageObjects\LoginPage.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BusinessLayer.PageObjects.RegistrationPage">
+    <Position X="3.5" Y="3.75" Width="2.25" />
+    <TypeIdentifier>
+      <HashCode>QBCEICCCOgAACIQAAAEIAAABAIAgCgEAUBCgEIBAIQA=</HashCode>
+      <FileName>PageObjects\RegistrationPage.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BusinessLayer.PageObjects.SpecialsPage">
+    <Position X="10.5" Y="3.75" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAIAAAAAAAAAEAAAAAEAAAAAQAAAgAgAAAEAAAIAAII=</HashCode>
+      <FileName>PageObjects\SpecialsPage.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
